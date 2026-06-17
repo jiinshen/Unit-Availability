@@ -7,6 +7,14 @@ description: Preferred response format for Trinity Rainfora availability and uni
 
 Use this format by default unless the user asks to change it.
 
+## Source And Access Rule
+
+- Live source of information: MHub at `https://secure.mhub.my/login`.
+- Use the Chrome/browser plugin for live MHub checks.
+- Strictly access MHub only when the user asks for Trinity Rainfora information.
+- Treat MHub as the source of truth for current Tower A and Tower B availability, layout type, list price, sqft, and price chart details.
+- Do not save plaintext login credentials in this file. Use credentials only when the user explicitly provides or authorizes them for the lookup.
+
 ## Available Units Request
 
 When the user asks for available units for Trinity Rainfora:
